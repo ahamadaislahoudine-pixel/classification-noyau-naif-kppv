@@ -1,0 +1,5 @@
+"donnees","classifieur","parametre","erreur_test"
+"Two Moons","Noyau naïf","h = 0.3",0.003
+"Two Moons","k-PPV","k = 8",0.002
+"DataIM (V-Fold répétée)","Noyau naïf","h = 0.5",0
+"DataIM (V-Fold répétée)","k-PPV","k = 7",0
